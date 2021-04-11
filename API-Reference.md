@@ -1260,7 +1260,7 @@ Gets or sets whether messages should be encrypted or not.
 
 ### Serializer
 
-Gets or sets the serializer to be used (Binary serializer is used, if set to null).
+Gets or sets the serializer to be used (BSON serializer is used, if set to null).
 
 ### ServerHostName
 
@@ -3810,7 +3810,7 @@ Gets or sets an optional action which should be called on server startup to regi
 
 ### Serializer
 
-Gets or sets the serializer to be used (Binary serializer is used, if set to null).
+Gets or sets the serializer to be used (BSON serializer is used, if set to null).
 
 ### SessionRepository
 
