@@ -10,5 +10,13 @@ All methods that are called on such a **proxy**, are serialized and sent over th
 
 To bring that RPC thing to work, CoreRemoting needs the following components:
 
+**Interfaces of CoreRemoting server components**
+
 ![Remoting Server Structure](https://raw.githubusercontent.com/theRainbird/CoreRemoting/master/docs/images/RemotingServer_Structure.png)
+
+What implementations of this component interfaces a CoreRemoting server instance should use, is defined in it's configuration, which is done via a ServerConfig object. Most properties of the **ServerConfig** class have default values. If, for example, no channel is explicitly specified in the configuration, a websocket channel is used as default.  
+
+**Interfaces of CoreRemoting client components**
+
 ![Remoting Client Structure](https://raw.githubusercontent.com/theRainbird/CoreRemoting/master/docs/images/RemotingClient_Structure.png)
+
