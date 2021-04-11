@@ -8,4 +8,6 @@ Clients can call methods of the provided services remotely over the network (**R
 Because the client only knows the shared interface of the service, but not the service implementation, a proxy for the service is needed. 
 All methods that are called on such a **proxy**, are serialized and sent over the network to the server. On server side the call is deserialized and dispatched to the real service implementation. After successful execution of the service method, the result is serialized and sent back to the calling client.
 
+To bring that RPC thing to work, CoreRemoting needs the following components:
 ![Remoting Server Structure](https://raw.githubusercontent.com/theRainbird/CoreRemoting/master/docs/images/RemotingServer_Structure.png)
+![Remoting Client Structure](https://raw.githubusercontent.com/theRainbird/CoreRemoting/master/docs/images/RemotingClient_Structure.png)
