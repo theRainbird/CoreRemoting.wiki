@@ -1,44 +1,106 @@
 # CoreRemoting
 
+## Namespace CoreRemoting
+<table>
+<tbody>
+<tr>
+<td><a href="#callcontext">CallContext</a></td>
+<td><a href="#callcontextentry">CallContextEntry</a></td>
+<td><a href="#clientconfig">ClientConfig</a></td>
+</tr>
+<tr>
+<td><a href="#clientrpccontext">ClientRpcContext</a></td>
+<td><a href="#iremotingclient">IRemotingClient</a></td>
+<td><a href="#iremotingserver">IRemotingServer</a></td>
+</tr>
+<tr>
+<td><a href="#iserviceproxy">IServiceProxy</a></td>
+<td><a href="#isessionrepository">ISessionRepository</a></td>
+<td><a href="#micosoftdependencyinjectionextensionmethods">MicosoftDependencyInjectionExtensionMethods</a></td>
+</tr>
+<tr>
+<td><a href="#onewayattribute">OneWayAttribute</a></td>
+<td><a href="#remoteinvocationexception">RemoteInvocationException</a></td>
+<td><a href="#remotingclient">RemotingClient</a></td>
+</tr>
+<tr>
+<td><a href="#remotingexception">RemotingException</a></td>
+<td><a href="#remotingserver">RemotingServer</a></td>
+<td><a href="#remotingsession">RemotingSession</a></td>
+</tr>
+<tr>
+<td><a href="#serverconfig">ServerConfig</a></td>
+<td><a href="#serverrpccontext">ServerRpcContext</a></td>
+<td><a href="#serviceproxy_t">ServiceProxy&lt;T&gt;</a></td>
+</tr>
+<tr>
+<td><a href="#sessionrepository">SessionRepository</a></td>
+</tr>
+</tbody>
+</table>
+
+## Namespace CoreRemoting.Authentication
 <table>
 <tbody>
 <tr>
 <td><a href="#authenticationrequestmessage">AuthenticationRequestMessage</a></td>
 <td><a href="#authenticationresponsemessage">AuthenticationResponseMessage</a></td>
-</tr>
-<tr>
 <td><a href="#credential">Credential</a></td>
+</tr>
+<tr>
 <td><a href="#iauthenticationprovider">IAuthenticationProvider</a></td>
-</tr>
-<tr>
 <td><a href="#remotingidentity">RemotingIdentity</a></td>
-<td><a href="#callcontext">CallContext</a></td>
 </tr>
+</tbody>
+</table>
+
+## Namespace CoreRemoting.Channels
+<table>
+<tbody>
 <tr>
-<td><a href="#callcontextentry">CallContextEntry</a></td>
 <td><a href="#iclientchannel">IClientChannel</a></td>
-</tr>
-<tr>
 <td><a href="#irawmessagetransport">IRawMessageTransport</a></td>
 <td><a href="#iserverchannel">IServerChannel</a></td>
 </tr>
 <tr>
 <td><a href="#networkexception">NetworkException</a></td>
-<td><a href="#rpcwebsocketsharpbehavior">RpcWebsocketSharpBehavior</a></td>
 </tr>
+</tbody>
+</table>
+
+## Namespace CoreRemoting.Channels.Websocket
+<table>
+<tbody>
 <tr>
+<td><a href="#rpcwebsocketsharpbehavior">RpcWebsocketSharpBehavior</a></td>
 <td><a href="#websocketclientchannel">WebsocketClientChannel</a></td>
 <td><a href="#websocketserverchannel">WebsocketServerChannel</a></td>
 </tr>
+</tbody>
+</table>
+
+## Namespace CoreRemoting.ClassicRemotingApi.ConfigSection
+<table>
+<tbody>
+<tr>
+<tr>
+<td><a href="#remotingconfiguration">RemotingConfiguration</a></td>
+<td><a href="#remotingservices">RemotingServices</a></td>
+<td><a href="#wellknownservicetypeentry">WellKnownServiceTypeEntry</a></td>
+</tr>
+</tbody>
+</table>
+
+## Namespace CoreRemoting.ClassicRemotingApi.ConfigSection
+<table>
+<tbody>
 <tr>
 <td><a href="#clientinstanceconfigelement">ClientInstanceConfigElement</a></td>
 <td><a href="#clientinstanceconfigelementcollection">ClientInstanceConfigElementCollection</a></td>
-</tr>
-<tr>
 <td><a href="#configsectionextensionmethods">ConfigSectionExtensionMethods</a></td>
-<td><a href="#coreremotingconfigsection">CoreRemotingConfigSection</a></td>
 </tr>
 <tr>
+<td><a href="#coreremotingconfigsection">CoreRemotingConfigSection</a></td>
 <td><a href="#serverinstanceconfigelement">ServerInstanceConfigElement</a></td>
 <td><a href="#serverinstanceconfigelementcollection">ServerInstanceConfigElementCollection</a></td>
 </tr>
@@ -46,19 +108,15 @@
 <td><a href="#wellknownserviceconfigelement">WellKnownServiceConfigElement</a></td>
 <td><a href="#wellknownserviceconfigelementcollection">WellKnownServiceConfigElementCollection</a></td>
 </tr>
+</tbody>
+</table>
+
+## Namespace CoreRemoting.DependencyInjection
+<table>
+<tbody>
 <tr>
-<td><a href="#remotingconfiguration">RemotingConfiguration</a></td>
-<td><a href="#remotingservices">RemotingServices</a></td>
-</tr>
 <tr>
-<td><a href="#wellknownservicetypeentry">WellKnownServiceTypeEntry</a></td>
-<td><a href="#clientconfig">ClientConfig</a></td>
-</tr>
-<tr>
-<td><a href="#clientrpccontext">ClientRpcContext</a></td>
 <td><a href="#castlewindsordependencyinjectioncontainer">CastleWindsorDependencyInjectionContainer</a></td>
-</tr>
-<tr>
 <td><a href="#dependencyinjectioncontainerextensions">DependencyInjectionContainerExtensions</a></td>
 <td><a href="#idependencyinjectioncontainer">IDependencyInjectionContainer</a></td>
 </tr>
@@ -66,103 +124,101 @@
 <td><a href="#microsoftdependencyinjectioncontainer">MicrosoftDependencyInjectionContainer</a></td>
 <td><a href="#servicelifetime">ServiceLifetime</a></td>
 </tr>
+</tbody>
+</table>
+
+## Namespace CoreRemoting.Encryption
+<table>
+<tbody>
 <tr>
 <td><a href="#aesencryption">AesEncryption</a></td>
 <td><a href="#encryptedsecret">EncryptedSecret</a></td>
-</tr>
-<tr>
 <td><a href="#rsakeyexchange">RsaKeyExchange</a></td>
-<td><a href="#rsakeypair">RsaKeyPair</a></td>
 </tr>
 <tr>
+<td><a href="#rsakeypair">RsaKeyPair</a></td>
 <td><a href="#rsasignature">RsaSignature</a></td>
 <td><a href="#signedmessagedata">SignedMessageData</a></td>
 </tr>
-<tr>
-<td><a href="#iremotingclient">IRemotingClient</a></td>
-<td><a href="#iremotingserver">IRemotingServer</a></td>
-</tr>
-<tr>
-<td><a href="#iserviceproxy">IServiceProxy</a></td>
-<td><a href="#isessionrepository">ISessionRepository</a></td>
-</tr>
-<tr>
-<td><a href="#micosoftdependencyinjectionextensionmethods">MicosoftDependencyInjectionExtensionMethods</a></td>
-<td><a href="#onewayattribute">OneWayAttribute</a></td>
-</tr>
+</tbody>
+</table>
+
+## Namespace CoreRemoting.RemoteDelegates
+<table>
+<tbody>
 <tr>
 <td><a href="#clientdelegateinfo">ClientDelegateInfo</a></td>
 <td><a href="#clientdelegateregistry">ClientDelegateRegistry</a></td>
-</tr>
-<tr>
 <td><a href="#delegateproxy">DelegateProxy</a></td>
-<td><a href="#delegateproxyfactory">DelegateProxyFactory</a></td>
 </tr>
 <tr>
+<td><a href="#delegateproxyfactory">DelegateProxyFactory</a></td>
 <td><a href="#idelegateproxy">IDelegateProxy</a></td>
 <td><a href="#idelegateproxyfactory">IDelegateProxyFactory</a></td>
 </tr>
 <tr>
 <td><a href="#remotedelegateinfo">RemoteDelegateInfo</a></td>
 <td><a href="#remotedelegateinvocationeventaggregator">RemoteDelegateInvocationEventAggregator</a></td>
-</tr>
-<tr>
 <td><a href="#remotedelegateinvocationneededeventhandler">RemoteDelegateInvocationNeededEventHandler</a></td>
-<td><a href="#remoteinvocationexception">RemoteInvocationException</a></td>
 </tr>
-<tr>
-<td><a href="#remotingclient">RemotingClient</a></td>
-<td><a href="#remotingexception">RemotingException</a></td>
-</tr>
-<tr>
-<td><a href="#remotingserver">RemotingServer</a></td>
-<td><a href="#remotingsession">RemotingSession</a></td>
-</tr>
+</tbody>
+</table>
+
+## Namespace CoreRemoting.RpcMessaging
+<table>
+<tbody>
 <tr>
 <td><a href="#goodbyemessage">GoodbyeMessage</a></td>
 <td><a href="#imessageencryptionmanager">IMessageEncryptionManager</a></td>
-</tr>
-<tr>
 <td><a href="#imethodcallmessagebuilder">IMethodCallMessageBuilder</a></td>
-<td><a href="#messageencryptionmanager">MessageEncryptionManager</a></td>
 </tr>
 <tr>
+<td><a href="#messageencryptionmanager">MessageEncryptionManager</a></td>
 <td><a href="#messagingextensionmethods">MessagingExtensionMethods</a></td>
 <td><a href="#methodcallmessage">MethodCallMessage</a></td>
 </tr>
 <tr>
 <td><a href="#methodcallmessagebuilder">MethodCallMessageBuilder</a></td>
 <td><a href="#methodcalloutparametermessage">MethodCallOutParameterMessage</a></td>
-</tr>
-<tr>
 <td><a href="#methodcallparametermessage">MethodCallParameterMessage</a></td>
-<td><a href="#methodcallresultmessage">MethodCallResultMessage</a></td>
 </tr>
 <tr>
+<td><a href="#methodcallresultmessage">MethodCallResultMessage</a></td>
 <td><a href="#remotedelegateinvocationmessage">RemoteDelegateInvocationMessage</a></td>
 <td><a href="#wiremessage">WireMessage</a></td>
 </tr>
+</tbody>
+</table>
+
+## Namespace CoreRemoting.Serialization
+<table>
+<tbody>
+<tr>
+<td><a href="#iserializeradapter">ISerializerAdapter</a></td>
+</tr>
+</tbody>
+</table>
+
+## Namespace CoreRemoting.Serialization.Binary
+<table>
+<tbody>
 <tr>
 <td><a href="#binaryformatterextensions">BinaryFormatterExtensions</a></td>
 <td><a href="#binaryserializeradapter">BinarySerializerAdapter</a></td>
-</tr>
-<tr>
 <td><a href="#binaryserializerconfig">BinarySerializerConfig</a></td>
-<td><a href="#customdelegateserializationholder">CustomDelegateSerializationHolder</a></td>
 </tr>
 <tr>
+<td><a href="#customdelegateserializationholder">CustomDelegateSerializationHolder</a></td>
 <td><a href="#datasetsurrogate">DataSetSurrogate</a></td>
 <td><a href="#delegatevalidator">DelegateValidator</a></td>
 </tr>
 <tr>
 <td><a href="#idelegatevalidator">IDelegateValidator</a></td>
 <td><a href="#itypenamevalidator">ITypeNameValidator</a></td>
-</tr>
-<tr>
 <td><a href="#safeserializationbinder">SafeSerializationBinder</a></td>
-<td><a href="#safesurrogateselector">SafeSurrogateSelector</a></td>
 </tr>
 <tr>
+<td><a href="#safesurrogateselector">SafeSurrogateSelector</a></td>
 <td><a href="#typefullname">TypeFullName</a></td>
 <td><a href="#typenamevalidator">TypeNameValidator</a></td>
 </tr>
@@ -170,25 +226,21 @@
 <td><a href="#unsafedeserializationexception">UnsafeDeserializationException</a></td>
 <td><a href="#windowsidentitysurrogate">WindowsIdentitySurrogate</a></td>
 </tr>
+</tbody>
+</table>
+
+## Namespace CoreRemoting.Serialization.Bson
+<table>
+<tbody>
 <tr>
 <td><a href="#bsonserializeradapter">BsonSerializerAdapter</a></td>
 <td><a href="#bsonserializerconfig">BsonSerializerConfig</a></td>
-</tr>
-<tr>
 <td><a href="#envelope">Envelope</a></td>
-<td><a href="#iserializeradapter">ISerializerAdapter</a></td>
-</tr>
-<tr>
-<td><a href="#serverconfig">ServerConfig</a></td>
-<td><a href="#serverrpccontext">ServerRpcContext</a></td>
-</tr>
-<tr>
-<td><a href="#serviceproxy\`1">ServiceProxy\`1</a></td>
-<td><a href="#sessionrepository">SessionRepository</a></td>
 </tr>
 </tbody>
 </table>
 
+***
 
 ## AuthenticationRequestMessage
 
@@ -3793,7 +3845,7 @@ Gets or sets the CoreRemoting session that is used to handle the RPC.
 Gets or sets the unique key of RPC call.
 
 
-## ServiceProxy\`1
+## ServiceProxy_T
 
 Implements a proxy of a remote service that is hosted on a CoreRemoting server.. This is doing the RPC magic of CoreRemoting at client side.
 
