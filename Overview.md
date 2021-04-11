@@ -20,3 +20,4 @@ What implementations of this component interfaces a CoreRemoting server instance
 
 ![Remoting Client Structure](https://raw.githubusercontent.com/theRainbird/CoreRemoting/master/docs/images/RemotingClient_Structure.png)
 
+On client side, there is also configuration needed, which is done via a **[ClientConfig](https://github.com/theRainbird/CoreRemoting/wiki/API-Reference#clientconfig)** object.
