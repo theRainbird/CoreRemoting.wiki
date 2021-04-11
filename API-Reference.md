@@ -83,9 +83,10 @@
 <table>
 <tbody>
 <tr>
-<tr>
 <td><a href="#remotingconfiguration">RemotingConfiguration</a></td>
 <td><a href="#remotingservices">RemotingServices</a></td>
+</tr>
+<tr>
 <td><a href="#wellknownservicetypeentry">WellKnownServiceTypeEntry</a></td>
 </tr>
 </tbody>
@@ -97,10 +98,12 @@
 <tr>
 <td><a href="#clientinstanceconfigelement">ClientInstanceConfigElement</a></td>
 <td><a href="#clientinstanceconfigelementcollection">ClientInstanceConfigElementCollection</a></td>
-<td><a href="#configsectionextensionmethods">ConfigSectionExtensionMethods</a></td>
 </tr>
 <tr>
+<td><a href="#configsectionextensionmethods">ConfigSectionExtensionMethods</a></td>
 <td><a href="#coreremotingconfigsection">CoreRemotingConfigSection</a></td>
+</tr>
+<tr>
 <td><a href="#serverinstanceconfigelement">ServerInstanceConfigElement</a></td>
 <td><a href="#serverinstanceconfigelementcollection">ServerInstanceConfigElementCollection</a></td>
 </tr>
@@ -118,10 +121,12 @@
 <tr>
 <td><a href="#castlewindsordependencyinjectioncontainer">CastleWindsorDependencyInjectionContainer</a></td>
 <td><a href="#dependencyinjectioncontainerextensions">DependencyInjectionContainerExtensions</a></td>
-<td><a href="#idependencyinjectioncontainer">IDependencyInjectionContainer</a></td>
 </tr>
 <tr>
+<td><a href="#idependencyinjectioncontainer">IDependencyInjectionContainer</a></td>
 <td><a href="#microsoftdependencyinjectioncontainer">MicrosoftDependencyInjectionContainer</a></td>
+</tr>
+<tr>
 <td><a href="#servicelifetime">ServiceLifetime</a></td>
 </tr>
 </tbody>
