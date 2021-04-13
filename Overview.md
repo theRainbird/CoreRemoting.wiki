@@ -22,6 +22,6 @@ What implementations of this component interfaces a CoreRemoting server instance
 
 On client side, there is also configuration needed, which is done via a **[ClientConfig](https://github.com/theRainbird/CoreRemoting/wiki/API-Reference#clientconfig)** object.
 
-The diagram below shows the architecture of the **["Hello World"](https://github.com/theRainbird/CoreRemoting/tree/master/Examples/HelloWorld)** example application.
+The diagram below shows the RPC call flow of the **["Hello World"](https://github.com/theRainbird/CoreRemoting/tree/master/Examples/HelloWorld)** example application.
 
 ![Hello World Application as Diagram](https://raw.githubusercontent.com/theRainbird/CoreRemoting/master/docs/images/HelloWorld_AsDiagram.png)
