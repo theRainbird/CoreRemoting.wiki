@@ -18,17 +18,17 @@ What implementations of this component interfaces a CoreRemoting server instance
 
 To create a new server instance which is configured to to host the SayHelloService class as service,  using ISayHelloService as public service interface and listen on localhost at port 9090, the following C# code is needed:
 
-`using var server = new RemotingServer(new ServerConfig()`
-`{`
-    `HostName = "localhost",`
-    `NetworkPort = 9090,`
-    `RegisterServicesAction = container =>`
-    `{`
-        `container.RegisterService<ISayHelloService, SayHelloService>(ServiceLifetime.Singleton);`
-    `}`
-`});`
+    using var server = new RemotingServer(new ServerConfig()
+    {
+        HostName = "localhost",
+        NetworkPort = 9090,
+        RegisterServicesAction = container =>
+        {
+            container.RegisterService<ISayHelloService, SayHelloService>(ServiceLifetime.Singleton);
+        }
+    });
 
-`server.Start();`           
+    server.Start();         
 
 **Interfaces of CoreRemoting client components**
 
