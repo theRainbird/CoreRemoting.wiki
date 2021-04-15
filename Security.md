@@ -82,4 +82,7 @@ The authentication provider must be set to the AuthenticationProvider property o
 The following predefined authentication providers are available as nuget packages:
 Provider Class|Description|Nuget Package
 --------|-----------|-------------
-LinuxPamAuthProvider|Checks credentials against local linux users<br>_(uses PAM)_|https://www.nuget.org/packages/CoreRemoting.Authentication.LinuxPamAuthProvider/
+LinuxPamAuthProvider|Checks credentials against local Linux users<br>_(uses PAM)_<br>Credentials: **username**, **password**|https://www.nuget.org/packages/CoreRemoting.Authentication.LinuxPamAuthProvider/
+WindowsAuthProvider|Checks credentials against Windows users<br>Credentials: **username**, **password**, _**domain**_ _(optional)_|https://www.nuget.org/packages/CoreRemoting.Authentication.WindowsAuthProvider/
+GenericOsAuthProvider|Automatically detects OS _(Windows/Linux)_ and selects the proper authentication provider for authentication of local OS users<br>Credentials: **username**, **password**|https://www.nuget.org/packages/CoreRemoting.Authentication.GenericOsAuthProvider/
+
