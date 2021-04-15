@@ -18,6 +18,7 @@ What implementations of this component interfaces a CoreRemoting server instance
 
 To create a new server instance which is configured to to host the SayHelloService class as service,  using ISayHelloService as public service interface and listen on localhost at port 9090, the following C# code is needed:
 
+```C#
     using var server = new RemotingServer(new ServerConfig()
     {
         HostName = "localhost",
@@ -29,7 +30,7 @@ To create a new server instance which is configured to to host the SayHelloServi
     });
 
     server.Start();         
-
+```
 **Interfaces of CoreRemoting client components**
 
 ![Remoting Client Structure](https://raw.githubusercontent.com/theRainbird/CoreRemoting/master/docs/images/RemotingClient_Structure.png)
@@ -37,7 +38,7 @@ To create a new server instance which is configured to to host the SayHelloServi
 On client side, there is also configuration needed, which is done via a **[ClientConfig](https://github.com/theRainbird/CoreRemoting/wiki/API-Reference#clientconfig)** object.
 
 To connect to the server, the following code is needed on client side:
-
+```C#
     using var client = new RemotingClient(new ClientConfig()
     {
         ServerHostName = "localhost",
@@ -45,11 +46,11 @@ To connect to the server, the following code is needed on client side:
     });
     
     client.Connect();
-
+```
 After the client instance is connected to the server, a proxy can be created to call methods on a remote service.  
-
+```C#
     ISayHelloService proxy = client.CreateProxy<ISayHelloService>();
-
+```
 The diagram below shows the RPC call flow of the **["Hello World"](https://github.com/theRainbird/CoreRemoting/tree/master/Examples/HelloWorld)** example application.
 
 ![Hello World Application as Diagram](https://raw.githubusercontent.com/theRainbird/CoreRemoting/master/docs/images/HelloWorld_AsDiagram.png)
