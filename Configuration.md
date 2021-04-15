@@ -6,7 +6,7 @@ NetworkPort|Network port to listen on|int|9090
 MessageEncryption|Specifies if communication should be encrypted on message level|bool|true 
 KeySize|key size for asymmetric encryption _(only relevant, if message encryption is enabled)_|int|4096
 Serializer|Specifies the serializer to be used|ISerializerAdapter|BsonSerializerAdapter
-DependencyInjectionContainer|DI container used to resolve services|IDependencyInjectionContainer|CastleWindsorDependencyInjectionContainer
+DependencyInjectionContainer|DI container used to resolve services|IDependency InjectionContainer|CastleWindsorDependencyInjectionContainer
 RegisterServicesAction|**Optional:** Action that is called on server startup, to register services in the DI container|Action<IDependencyInjectionContainer>|null
 SessionRepository|Specifies a repository to hold sessions|ISessionRepository|SessionRepository
 Channel|A channel to handle network communication|IServerChannel|WebsocketServerChannel
