@@ -10,7 +10,7 @@ Dependency InjectionContainer|DI container used to resolve services|IDependency 
 RegisterServicesAction|**Optional:** Action that is called on server startup, to register services in the DI container|Action<IDependencyInjectionContainer>|null
 SessionRepository|Specifies a repository to hold sessions|ISessionRepository|SessionRepository
 Channel|A channel to handle network communication|IServerChannel|WebsocketServerChannel
-AuthenticationProvider|**Optional:** A provider to handle authentification requests|IAuthenticationProvider|null
+AuthenticationProvider|**Optional:** A provider to handle authentification requests<br>_See also: [Autentication](https://github.com/theRainbird/CoreRemoting/wiki/Security#authentication)_|IAuthenticationProvider|null
 AuthenticationRequired|Specifies if authentification is required|bool|false
 UniqueServer InstanceName|**Optional:** Unique name of the server instance|string|_Guid generated at runtime_
 InactiveSession SweepInterval|Sweep interval for inactive sessions in seconds _(No session sweeping if set to 0)_|int|60
@@ -32,7 +32,7 @@ Serializer|Specifies the serializer to be used|ISerializerAdapter|BsonSerializer
 MessageEncryption|Specifies if communication should be encrypted on message level|bool|true 
 KeySize|key size for asymmetric encryption _(only relevant, if message encryption is enabled)_|int|4096
 Channel|A channel to handle network communication|IClientChannel|WebsocketClientChannel
-Credentials|**Optional:** Array of credentials of authentication _(depends on the authentication provider used on server side)_|Credential[]|null
+Credentials|**Optional:** Array of credentials of authentication _(depends on the authentication provider used on server side)_<br>_See also: [Autentication](https://github.com/theRainbird/CoreRemoting/wiki/Security#authentication)_|Credential[]|null
 KeepSessionAliveInterval|Interval in seconds to keep session alive, even on idle _(session is not kept alive if set to 0)_|int|20
 IsDefault|Specifies if this is the default client instance _(only relevant when using Classic Remoting API of CoreRemoting)|bool|false
 
