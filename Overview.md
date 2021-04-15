@@ -54,3 +54,5 @@ After the client instance is connected to the server, a proxy can be created to 
 The diagram below shows the RPC call flow of the **["Hello World"](https://github.com/theRainbird/CoreRemoting/tree/master/Examples/HelloWorld)** example application.
 
 ![Hello World Application as Diagram](https://raw.githubusercontent.com/theRainbird/CoreRemoting/master/docs/images/HelloWorld_AsDiagram.png)
+
+Please also read the [security documentation page](https://github.com/theRainbird/CoreRemoting/wiki/Security) to learn how to secure your CoreRemoting application.
