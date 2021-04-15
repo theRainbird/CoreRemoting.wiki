@@ -78,4 +78,8 @@ The authentication provider must be set to the AuthenticationProvider property o
 
     server.Start();         
 ```
-
+### Predefined Authentication Providers
+The following predefined authentication providers are available as nuget packages:
+Provider Class|Description|Nuget Package
+--------|-----------|-------------
+LinuxPamAuthProvider|Checks credentials against local linux users<br>_(uses PAM)_|https://www.nuget.org/packages/CoreRemoting.Authentication.LinuxPamAuthProvider/
