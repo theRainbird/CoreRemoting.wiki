@@ -16,6 +16,66 @@ No certificate files are needed. CoreRemoting uses the BCL Cryto APIs directly.
 Message encryption configuration must be set the same on server and client _(e.g. if server has message encryption on and client has not, the client will not be able to establish a connection)_. The same goes for key size. Both client and server create their own key public/private key pair. The keys must have the same key size _(default is 4096)_.
 
 ## Authentication
+CoreRemoting has a built in extensible authentication system. Implement [IAuthenticationProvider](https://github.com/theRainbird/CoreRemoting/wiki/API-Reference#iauthenticationprovider) interface to add authentication support to your CoreRemoting server. It has only one method, that takes an [Credential](https://github.com/theRainbird/CoreRemoting/wiki/API-Reference#credential) array, which contains the credentials provided by the calling client, and provides an [RemotingIdentity](https://github.com/theRainbird/CoreRemoting/wiki/API-Reference#remotingidentity) object, if authentication was successful.
 
+The following code shows an example implementation of [IAuthenticationProvider](https://github.com/theRainbird/CoreRemoting/wiki/API-Reference#iauthenticationprovider)_(In a real application in most cases a database is queried in order to check credentials)_:
+```C#
+    public class SimpleAuthenticationProvider : CoreRemoting.Authentication.IAuthenticationProvider
+    {
+        public bool Authenticate(Credential[] credentials, out RemotingIdentity authenticatedIdentity)
+        {
+            authenticatedIdentity = null;
+            
+            if (credentials == null)
+                return false;
 
+            var userName =
+                credentials
+                    .Where(c => c.Name.ToLower() == "username")
+                    .Select(c => c.Value)
+                    .FirstOrDefault();
+            
+            var password =
+                credentials
+                    .Where(c => c.Name.ToLower() == "password")
+                    .Select(c => c.Value)
+                    .FirstOrDefault();
+
+            //TODO: Replace with database or LDAP query in your application
+            var isAuthenticated = 
+                userName == "admin" && 
+                password == "secret";
+
+            if (isAuthenticated)
+            {
+                authenticatedIdentity =
+                    new RemotingIdentity()
+                    {
+                        Name = userName,
+                        IsAuthenticated = true
+                    };
+
+                return true;
+            }
+
+            return false;
+        }
+    }
+```
+The authentication provider must be set to the AuthenticationProvider property of the [ServerConfig](https://github.com/theRainbird/CoreRemoting/wiki/Configuration#serverconfig).
+
+```C#
+    using var server = new RemotingServer(new ServerConfig()
+    {
+        HostName = "localhost",
+        NetworkPort = 9090,
+        AuthenticationProvider = new SimpleAuthenticationProvider(), // <== Tell the CoreRemoting server to use your custom authentication provider
+        RegisterServicesAction = container =>
+        {
+            ...
+        }
+    });
+
+    server.Start();         
+```
 
