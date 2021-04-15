@@ -3,7 +3,7 @@ Property|Description|Type|Default value
 --------|-----------|----|-------------
 HostName|Host name or IP address|string|"localhost"
 NetworkPort|Network port to listen on|int|9090
-MessageEncryption|Specifies if communication should be encrypted on message level|bool|true 
+MessageEncryption|Specifies if communication should be encrypted on message level<br>_See also: [Message Encryption](https://github.com/theRainbird/CoreRemoting/wiki/Security#message-encryption)_|bool|true 
 KeySize|key size for asymmetric encryption _(only relevant, if message encryption is enabled)_|int|4096
 Serializer|Specifies the serializer to be used|ISerializerAdapter|BsonSerializerAdapter
 Dependency InjectionContainer|DI container used to resolve services|IDependency InjectionContainer|CastleWindsorDependency InjectionContainer
@@ -29,7 +29,7 @@ InvocationTimeout|Invocation timeout in seconds _(0 means infinite)_|int|0
 ServerHostName|Host name or IP address of the remote server|string|"localhost"
 ServerPort|Network port of the remote server|int|9090
 Serializer|Specifies the serializer to be used|ISerializerAdapter|BsonSerializerAdapter
-MessageEncryption|Specifies if communication should be encrypted on message level|bool|true 
+MessageEncryption|Specifies if communication should be encrypted on message level<br>_See also: [Message Encryption](https://github.com/theRainbird/CoreRemoting/wiki/Security#message-encryption)_|bool|true 
 KeySize|key size for asymmetric encryption _(only relevant, if message encryption is enabled)_|int|4096
 Channel|A channel to handle network communication|IClientChannel|WebsocketClientChannel
 Credentials|**Optional:** Array of credentials of authentication _(depends on the authentication provider used on server side)_<br>_See also: [Autentication](https://github.com/theRainbird/CoreRemoting/wiki/Security#authentication)_|Credential[]|null
