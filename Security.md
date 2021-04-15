@@ -7,6 +7,7 @@ Implement [IServerChannel](https://github.com/theRainbird/CoreRemoting/wiki/API-
 
 ## Message Encryption
 If message encryption is enabled _(default setting)_, the serialized [messages](https://github.com/theRainbird/CoreRemoting/wiki/API-Reference#wiremessage) are signed and encrypted, before sent over the network.<br>
+
 **RSA** is used for asymmetric encryption, signing and secure key exchange.<br>
 **AES** is used for symmetric encryption of the message data.
 
