@@ -6,7 +6,7 @@ If you cannot live without HTTPS, then you can implement custom CoreRemoting com
 Implement [IServerChannel](https://github.com/theRainbird/CoreRemoting/wiki/API-Reference#iserverchannel) and [IClientChannel](https://github.com/theRainbird/CoreRemoting/wiki/API-Reference#iclientchannel) to accomplish this _(Have a look at [Configuration](https://github.com/theRainbird/CoreRemoting/wiki/Configuration) to find out how you can tell CoreRemoting to use your custom channels)_.
 
 ## Message Encryption
-If message encryption is enabled (default setting), the serialized [messages](https://github.com/theRainbird/CoreRemoting/wiki/API-Reference#wiremessage) are signed and encrypted, before sent over the network.<br>
+If message encryption is enabled _(default setting)_, the serialized [messages](https://github.com/theRainbird/CoreRemoting/wiki/API-Reference#wiremessage) are signed and encrypted, before sent over the network.<br>
 **RSA** is used for asymmetric encryption, signing and secure key exchange.<br>
 **AES** is used for symmetric encryption of the message data.
 
