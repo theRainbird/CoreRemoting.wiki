@@ -36,6 +36,20 @@ To create a new server instance which is configured to to host the SayHelloServi
 
 On client side, there is also configuration needed, which is done via a **[ClientConfig](https://github.com/theRainbird/CoreRemoting/wiki/API-Reference#clientconfig)** object.
 
+To connect to the server, the following code is needed on client side:
+
+    using var client = new RemotingClient(new ClientConfig()
+    {
+        ServerHostName = "localhost",
+        ServerPort = 9090
+    });
+    
+    client.Connect();
+
+After the client instance is connected to the server, a proxy can be created to call methods on a remote service.  
+
+    ISayHelloService proxy = client.CreateProxy<ISayHelloService>();
+
 The diagram below shows the RPC call flow of the **["Hello World"](https://github.com/theRainbird/CoreRemoting/tree/master/Examples/HelloWorld)** example application.
 
 ![Hello World Application as Diagram](https://raw.githubusercontent.com/theRainbird/CoreRemoting/master/docs/images/HelloWorld_AsDiagram.png)
