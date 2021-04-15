@@ -85,4 +85,5 @@ Provider Class|Description|Nuget Package
 LinuxPamAuthProvider|Checks credentials against local Linux users<br>_(uses PAM)_<br>Credentials: **username**, **password**|https://www.nuget.org/packages/CoreRemoting.Authentication.LinuxPamAuthProvider/
 WindowsAuthProvider|Checks credentials against Windows users<br>Credentials: **username**, **password**, _**domain**_ _(optional)_|https://www.nuget.org/packages/CoreRemoting.Authentication.WindowsAuthProvider/
 GenericOsAuthProvider|Automatically detects OS _(Windows/Linux)_ and selects the proper authentication provider for authentication of local OS users<br>Credentials: **username**, **password**|https://www.nuget.org/packages/CoreRemoting.Authentication.GenericOsAuthProvider/
-
+### Provide Client Credentials
+Client credentials must be provided as [Credential](https://github.com/theRainbird/CoreRemoting/wiki/API-Reference#credential) array to the Credentials property of the [ClientConfig](https://github.com/theRainbird/CoreRemoting/wiki/Configuration#clientconfig) object. This must be done **before** the client is connected.
