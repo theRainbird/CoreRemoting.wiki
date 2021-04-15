@@ -69,6 +69,7 @@ The authentication provider must be set to the AuthenticationProvider property o
     {
         HostName = "localhost",
         NetworkPort = 9090,
+        AuthenticationRequired = true, // <== Only authenticated clients will be able to establish a connection
         AuthenticationProvider = new SimpleAuthenticationProvider(), // <== Tell the CoreRemoting server to use your custom authentication provider
         RegisterServicesAction = container =>
         {
@@ -87,3 +88,19 @@ WindowsAuthProvider|Checks credentials against Windows users<br>Credentials: **u
 GenericOsAuthProvider|Automatically detects OS _(Windows/Linux)_ and selects the proper authentication provider for authentication of local OS users<br>Credentials: **username**, **password**|https://www.nuget.org/packages/CoreRemoting.Authentication.GenericOsAuthProvider/
 ### Provide Client Credentials
 Client credentials must be provided as [Credential](https://github.com/theRainbird/CoreRemoting/wiki/API-Reference#credential) array to the Credentials property of the [ClientConfig](https://github.com/theRainbird/CoreRemoting/wiki/Configuration#clientconfig) object. This must be done **before** the client is connected.
+
+The following code shows how to provide credentials for the SimpleAuthenticationProvider example shown above:
+```C#
+    using var client = new RemotingClient(new ClientConfig()
+    {
+        ServerHostName = "localhost",
+        ServerPort = 9090,
+        Credentials = new []
+        {
+            new Credential("username", "admin"),
+            new Credential("password", "secret")
+        }
+    });
+    
+    client.Connect();
+``` 
