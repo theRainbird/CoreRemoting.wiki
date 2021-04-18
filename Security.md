@@ -1,5 +1,5 @@
 ## What about HTTPS?
-Currently there is no SSL/TLS implementation that works with .NET Framework 4.x and .NET Core/.NET 5+ and also running on Windows and Linux the same way. So CoreRemoting don't support HTTPS out of the box. Instead of encrypting on transport layer, CoreRemoting has integrated support to encryption on message layer.<br>
+Currently there is no SSL/TLS implementation that works with .NET Framework 4.x and .NET Core/.NET 5+ and also running on Windows and Linux the same way. So CoreRemoting doesn't support HTTPS out of the box. Instead of encrypting on transport layer, CoreRemoting has integrated support for encryption on message layer.<br>
 Please see next section for details.
 
 If you cannot live without HTTPS, then you can implement custom CoreRemoting communication channels.
