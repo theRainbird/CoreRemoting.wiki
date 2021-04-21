@@ -6,7 +6,7 @@ Sharing means that the **service interface** is defined in separate assembly tha
 Clients can call methods of the provided services remotely over the network (**R**emote **P**rocedure **C**all). 
 
 Because the client only knows the shared interface of the service, but not the service implementation, a proxy for the service is needed. 
-All methods that are called on such a **proxy**, are serialized and sent over the network to the server. On server side the call is deserialized and dispatched to the real service implementation. After successful execution of the service method, the result is serialized and sent back to the calling client.
+All methods that are called on such a **proxy**, are serialized _(see [Serialization](https://github.com/theRainbird/CoreRemoting/wiki/Serialization) chapter for details)_ and sent over the network to the server. On server side the call is deserialized and dispatched to the real service implementation. After successful execution of the service method, the result is serialized and sent back to the calling client.
 
 To bring that RPC thing to work, CoreRemoting needs the following components:
 
