@@ -17,7 +17,7 @@ Client and server must use the same serializer type in order to understand each 
 
 ## BSON Serializer
 
-If you don't specify a serializer, BSON serializer is used by default. BSON is a modern serialization format. It's faster and the serialized data is smaller than regular JSON. The fact that it is not human readable and is not supported by web browsers and Javascript interpreters doen't matter, because CoreRemoting communicates from .NET to .NET and doesn't support Javascript clients. If you write a new application and have no very special requirements BSON serializer should be a good choice in most cases.
+If you don't specify a serializer, BSON serializer is used by default. BSON is a modern serialization format. It's faster and the serialized data is smaller than regular JSON. The fact that it is not human readable and is not supported by web browsers and Javascript interpreters doesn't matter, because CoreRemoting communicates from .NET to .NET and doesn't support Javascript clients. If you write a new application and have no very special requirements BSON serializer should be a good choice in most cases.
 You can extend the BSON serializer with custom [JSON Converters](https://www.newtonsoft.com/json/help/html/CustomJsonConverter.htm)_(they work also for BSON)_ to control how specified types are serialized. Just set your needed JSON Converters at [BsonSerializerConfig](https://github.com/theRainbird/CoreRemoting/wiki/API-Reference#bsonserializerconfig) object and pass this to the BsonSerializerAdapter.
 
 ## Binary Serializer
