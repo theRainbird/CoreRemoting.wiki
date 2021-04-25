@@ -29,10 +29,11 @@ The following shows how a remote callback can be used to notify the client on pr
                 ArchiveFile(fileName: fileToArchive.Key, content: fileToArchive.Value);
                 processed++;
 
-                progressCallback?.Invoke(processed, total);
+                progressCallback?.Invoke(processed, total); // This calls the lambda expression with Console.WriteLine on client side
             }
         }
     }
 ```
 
 ## Remote Events
+Also events can be used in a natural way, just like `button1_Click` on Windows.Forms application. Event subscribers are called sequential in order they subscribed. Because of this, remote events may not be the best pattern for notification, if you have hundreds of clients.
