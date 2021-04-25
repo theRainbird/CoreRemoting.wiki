@@ -36,4 +36,5 @@ The following shows how a remote callback can be used to notify the client on pr
 ```
 
 ## Remote Events
-Also events can be used in a natural way, just like `button1_Click` on Windows.Forms application. Event subscribers are called sequential in order they subscribed. Because of this, remote events may not be the best pattern for notification, if you have hundreds of clients.
+Also events can be used in a natural way, just like `button1_Click` on Windows.Forms application. Event subscribers are called sequential in order they subscribed. Because of this, remote events may not be the best pattern for notification, if you have hundreds of clients.<br>
+Have a look at the HelloWorld example application _(A simple chat built with a remote event)_ to see remote events in action: https://github.com/theRainbird/CoreRemoting/tree/master/Examples/HelloWorld
