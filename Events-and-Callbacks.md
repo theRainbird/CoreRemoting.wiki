@@ -17,7 +17,9 @@ The following shows how a remote callback can be used to notify the client on pr
     // Server
     public class FileArchiveService : IFileArchiveService
     {
-        public void ArchiveFiles(Dictionary<string, byte[]> filesToArchive, Action<int, int> progressCallback)
+        public void ArchiveFiles(
+            Dictionary<string, byte[]> filesToArchive, 
+            Action<int, int> progressCallback)
         {
             int total = filesToArchive.Count;
             int processed = 0;
