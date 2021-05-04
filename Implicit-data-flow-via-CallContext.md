@@ -1,4 +1,4 @@
-CoreRemoting has a CallContext implementation that works in the same way as with classic .NET Remoting. Data that is set on client side flows implicitly to the server and back. The data is set, like in a dictionary, as name value pairs. 
+CoreRemoting has a [CallContext](https://github.com/theRainbird/CoreRemoting/wiki/API-Reference#callcontext) implementation that works in the same way as with classic .NET Remoting. Data that is set on client side flows implicitly to the server and back. The data is set, like in a dictionary, as name value pairs. 
 This can be very useful for implementing cross-cutting concerns. Have a look at the following example.
 
 #### Example (Client)
