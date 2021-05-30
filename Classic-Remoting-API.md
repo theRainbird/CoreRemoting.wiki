@@ -1,0 +1,1 @@
+To support classic .NET Remoting patterns, CoreRemoting offers a special additional API. This is especially useful, when migrating existing .NET Remoting applications to CoreRemoting. Instead of using Dependecy Injection, in .NET Remoting applications service registration is done with XML configuration files. 
