@@ -36,6 +36,14 @@ It is often said, that BinaryFormatter is insecure and should not be used. There
 If none of the above described serializers fits your needs, you could integrate the serializer of your choice easily. Just implement [ISerializerAdapter](https://github.com/theRainbird/CoreRemoting/wiki/API-Reference#iserializeradapter) interface. 
 You can use the source code of the existing serializer adapters as inspiration.
 
+# Cross framework serialization
 
-
+To support deserialization of .NET Core/.NET 5+ types on a .NET Framework 4.x process, add the following line in your Main method:
+`
+CrossFrameworkSerialization.RedirectPrivateCoreLibToMscorlib();
+`
+To support deserialization of .NET Framework 4.x types on a .NET Core/.NET 5+ process,  use:
+`
+CrossFrameworkSerialization.RedirectMscorlibToPrivateCoreLib();
+`
  
