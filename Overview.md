@@ -14,7 +14,7 @@ To bring that RPC thing to work, CoreRemoting needs the following components:
 
 ![Remoting Server Structure](https://raw.githubusercontent.com/theRainbird/CoreRemoting/master/docs/images/RemotingServer_Structure.png)
 
-What implementations of this component interfaces a CoreRemoting server instance should use, is defined in it's configuration, which is done via a ServerConfig object. Most properties of the **[ServerConfig](https://github.com/theRainbird/CoreRemoting/wiki/Configuration#serverconfig)** class have default values. If, for example, no channel is explicitly specified in the configuration, a websocket channel is used as default.  
+What implementations of this component interfaces a CoreRemoting server instance should use, is defined in it's configuration, which is done via a ServerConfig object. Most properties of the **[ServerConfig](https://github.com/theRainbird/CoreRemoting/wiki/Configuration#serverconfig)** class have default values. If, for example, no channel is explicitly specified in the configuration, a duplex TCP channel is used as default.  
 
 To create a new server instance which is configured to to host the SayHelloService class as service,  using ISayHelloService as public service interface and listen on localhost at port 9090, the following C# code is needed:
 
