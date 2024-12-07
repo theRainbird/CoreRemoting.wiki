@@ -2039,6 +2039,7 @@ Creates a new session.
 | Name | Description |
 | ---- | ----------- |
 | clientPublicKey | *System.Byte[]*<br>Client's public key |
+| clientAddress | *string*<br>Client's network address |
 | server | *CoreRemoting.IRemotingServer*<br>Server instance |
 | rawMessageTransport | *CoreRemoting.Channels.IRawMessageTransport*<br>Component that does the raw message transport |
 
@@ -2749,7 +2750,7 @@ Gets the unique name of this server instance.
 
 Implements a CoreRemoting session, which controls the CoreRemoting protocol on application layer at server side. This is doing the RPC magic of CoreRemoting at server side.
 
-### Constructor(keySize, clientPublicKey, server, rawMessageTransport)
+### Constructor(keySize, clientPublicKey, clientAddress, server, rawMessageTransport)
 
 Creates a new instance of the RemotingSession class.
 
@@ -2757,6 +2758,7 @@ Creates a new instance of the RemotingSession class.
 | ---- | ----------- |
 | keySize | *System.Int32*<br>Key size of the RSA keys for asymmetric encryption |
 | clientPublicKey | *System.Byte[]*<br>Public key of this session's client |
+| clientAddress | *string*<br>Client's network address |
 | server | *CoreRemoting.IRemotingServer*<br>Server instance, that hosts this session |
 | rawMessageTransport | *CoreRemoting.Channels.IRawMessageTransport*<br>Component, that does the raw message transport (send and receive) |
 
@@ -2767,6 +2769,10 @@ Event: Fired before the session is disposed to do some clean up.
 ### CreatedOn
 
 Gets the timestamp when this session was created.
+
+### ClientAddress
+
+Gets the client's network address.
 
 ### Dispose
 
